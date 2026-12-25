@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packages": {
     "com.imextech.smart1500.migration": {
-      "versionCode": 295,
-      "versionName": "0.14.240",
-      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.240/Smart1500-0.14.240-debug.apk",
-      "sha256": "132fde0232fb1039dbbc8ee68b9b836c7f7f5f5d7c281c548a20e2e30aaddc31",
-      "sizeBytes": 117102160,
-      "notes": "업데이트 메뉴 언어 즉시 반영 및 앱 업데이트 결과 팝업/다국어 안내 수정. 장비가 대기 중일 때 설치하세요."
+      "versionCode": 302,
+      "versionName": "0.14.247",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.247/Smart1500-0.14.247-debug.apk",
+      "sha256": "6a10c2347c0fd2768d2ab67ff92f6ea406db1ae0f829250800d0a10f65d9b37a",
+      "sizeBytes": 117128599,
+      "notes": "진단 버튼 폭과 하단 상태 카드 정리, 설정 위·아래 조절 버튼 확대. 장비가 대기 중일 때 설치하세요."
     }
   }
 }
