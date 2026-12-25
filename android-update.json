@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packages": {
     "com.imextech.smart1500.migration": {
-      "versionCode": 293,
-      "versionName": "0.14.238",
-      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.238/Smart1500-0.14.238-debug.apk",
-      "sha256": "ab3a6d0d244eeed1d7a7b9cfb80d452308e0c7469beac67a7713d354f96a866e",
-      "sizeBytes": 117559323,
-      "notes": "설치 완료 후 앱 재실행 요청과 완료 안내 추가. 장비가 대기 중일 때 설치하세요."
+      "versionCode": 294,
+      "versionName": "0.14.239",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.239/Smart1500-0.14.239-debug.apk",
+      "sha256": "4a8a7272e3fd0de4cca68901cc974e1ae75e8af21c89c03e098820bec3519721",
+      "sizeBytes": 117916173,
+      "notes": "통신 방식 설정과 업데이트 메뉴 분리. Wi-Fi 저장 및 새 펌웨어 업데이트 실행 버튼 추가. 장비가 대기 중일 때 설치하세요."
     }
   }
 }
