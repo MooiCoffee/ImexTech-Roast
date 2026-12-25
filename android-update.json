@@ -8,6 +8,14 @@
       "sha256": "6a10c2347c0fd2768d2ab67ff92f6ea406db1ae0f829250800d0a10f65d9b37a",
       "sizeBytes": 117128599,
       "notes": "진단 버튼 폭과 하단 상태 카드 정리, 설정 위·아래 조절 버튼 확대. 장비가 대기 중일 때 설치하세요."
+    },
+    "com.imextech.pro5.migration": {
+      "versionCode": 360,
+      "versionName": "0.14.305",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/pro5-0.14.305/PRO5-0.14.305-debug.apk",
+      "sha256": "055b53bd9170f0f12a5d17a2a1b3d49bcb15ff81af528a1d95181b750ca16e39",
+      "sizeBytes": 117675893,
+      "notes": "설정 및 업데이트 화면 디자인 적용, 1차크랙 물분사 사용/미사용별 보정값, 통신 아이콘 길게 누르기 통신설정 팝업 적용."
     }
   }
 }
