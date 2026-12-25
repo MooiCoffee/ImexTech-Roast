@@ -8,14 +8,6 @@
       "sha256": "6a10c2347c0fd2768d2ab67ff92f6ea406db1ae0f829250800d0a10f65d9b37a",
       "sizeBytes": 117128599,
       "notes": "진단 버튼 폭과 하단 상태 카드 정리, 설정 위·아래 조절 버튼 확대. 장비가 대기 중일 때 설치하세요."
-    },
-    "com.imextech.pro5.migration": {
-      "versionCode": 361,
-      "versionName": "0.14.306",
-      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/pro5-0.14.306/PRO5-0.14.306-debug.apk",
-      "sha256": "7c03dffa2e269c345e13473e04ad572da297e38a89dda2def2844d1a95ea24f2",
-      "sizeBytes": 118237657,
-      "notes": "PRO5 전용 장비 상태로 앱 업데이트 대기 상태를 확인하도록 수정. 다운로드와 설치 중 읽기 전용 상태 조회 유지, 장비 동작 시작 시 업데이트 중단."
     }
   }
 }

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "packages": {
+    "com.imextech.pro5.migration": {
+      "versionCode": 362,
+      "versionName": "0.14.307",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/pro5-0.14.307/PRO5-0.14.307-debug.apk",
+      "sha256": "b89495822a17d0f571b136f643f0da5ffd0a8acf2ec0fa4409762cb403cf59bb",
+      "sizeBytes": 117675897,
+      "notes": "PRO5 앱 업데이트 정보를 android-update-pro5.json 전용 파일로 분리. 0.14.306의 대기 상태 판정 수정 포함."
+    }
+  }
+}
