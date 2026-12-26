@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packages": {
     "com.imextech.smart1500.migration": {
-      "versionCode": 302,
-      "versionName": "0.14.247",
-      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.247/Smart1500-0.14.247-debug.apk",
-      "sha256": "6a10c2347c0fd2768d2ab67ff92f6ea406db1ae0f829250800d0a10f65d9b37a",
-      "sizeBytes": 117128599,
-      "notes": "진단 버튼 폭과 하단 상태 카드 정리, 설정 위·아래 조절 버튼 확대. 장비가 대기 중일 때 설치하세요."
+      "versionCode": 370,
+      "versionName": "0.14.315",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.315/SmartRoaster-0.14.315-debug.apk",
+      "sha256": "c4aabba053729c8a07b9aba0b8eafc6abfc03e8833aa90c5cbc0312d769e415c",
+      "sizeBytes": 118479945,
+      "notes": "SmartRoaster 통합 앱. Smart1500·5K 모델 선택 및 모델별 레시피·설정 저장. 1500 시스템 설정·자동/수동 새로만들기 디자인, 선택 아이콘 개선 포함. 펌웨어 변경 없음."
     }
   }
 }
