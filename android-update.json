@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packages": {
     "com.imextech.smart1500.migration": {
-      "versionCode": 370,
-      "versionName": "0.14.315",
-      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.315/SmartRoaster-0.14.315-debug.apk",
-      "sha256": "c4aabba053729c8a07b9aba0b8eafc6abfc03e8833aa90c5cbc0312d769e415c",
-      "sizeBytes": 118479945,
-      "notes": "SmartRoaster 통합 앱. Smart1500·5K 모델 선택 및 모델별 레시피·설정 저장. 1500 시스템 설정·자동/수동 새로만들기 디자인, 선택 아이콘 개선 포함. 펌웨어 변경 없음."
+      "versionCode": 371,
+      "versionName": "0.14.316",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.316/SmartRoaster-0.14.316-debug.apk",
+      "sha256": "87d90ce465813f9dd5a1bb85efe74bc4fb30b4976a9944970275e5963717896d",
+      "sizeBytes": 119055892,
+      "notes": "5K 설정 화면에서 댐퍼 시간 제거. 연결 전후 모두 5K는 7개 설정만 표시·편집하며 1500의 댐퍼 시간은 유지합니다. 기존 통신 형식과 오프라인 앱 설정 저장 유지. 펌웨어 변경 없음."
     }
   }
 }
