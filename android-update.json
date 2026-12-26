@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packages": {
     "com.imextech.smart1500.migration": {
-      "versionCode": 371,
-      "versionName": "0.14.316",
-      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.316/SmartRoaster-0.14.316-debug.apk",
-      "sha256": "87d90ce465813f9dd5a1bb85efe74bc4fb30b4976a9944970275e5963717896d",
-      "sizeBytes": 119055892,
-      "notes": "5K 설정 화면에서 댐퍼 시간 제거. 연결 전후 모두 5K는 7개 설정만 표시·편집하며 1500의 댐퍼 시간은 유지합니다. 기존 통신 형식과 오프라인 앱 설정 저장 유지. 펌웨어 변경 없음."
+      "versionCode": 372,
+      "versionName": "0.14.317",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.317/SmartRoaster-0.14.317-debug.apk",
+      "sha256": "f7cdfafe4ec978a95e2e9be69e3813acba6aa687054c878ce25e95fab3037bd2",
+      "sizeBytes": 118479837,
+      "notes": "5K 모드 앱 업데이트가 Android 설치 확인 안내에서 멈추는 문제 수정. 1500·5K 설치 결과 수신 경로 통합, 실제 설치 확인 창 호출 및 응답 시간 초과 안내 추가. 기존 버전에서 설치 화면이 안 열리면 이번 APK는 한 번 직접 설치하세요. 펌웨어 변경 없음."
     }
   }
 }
