@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packages": {
     "com.imextech.smart1500.migration": {
-      "versionCode": 376,
-      "versionName": "0.14.321",
-      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.321/SmartRoaster.apk",
-      "sha256": "5f09a3820e1cc939c98e3610789c7f67bfc1f6880f5e9804fa07c261a87d0a96",
-      "sizeBytes": 118512697,
-      "notes": "통합 펌웨어 28의 Bluetooth 장비 모델 저장 지원. 모델 미설정 보드 최초 설정, 시스템 설정에서 1500·5K 변경, ESP32 저장 확인 후 재시작·재연결. 모델별 레시피·설정 유지."
+      "versionCode": 377,
+      "versionName": "0.14.322",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.322/SmartRoaster.apk",
+      "sha256": "c2c718184f8ddf0bb60f1a1bb05bef5290e67c532431226048bc1e01c9952458",
+      "sizeBytes": 118496225,
+      "notes": "5K 모델 펌웨어 업데이트 확인 주소를 공통 main/version.txt로 수정. 1500과 5K 모두 같은 서버 버전을 표시하며 통합 펌웨어 29를 지원합니다."
     }
   }
 }
