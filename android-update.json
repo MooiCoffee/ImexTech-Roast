@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packages": {
     "com.imextech.smart1500.migration": {
-      "versionCode": 378,
-      "versionName": "0.14.323",
-      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.323/SmartRoaster.apk",
-      "sha256": "c6c55e21f79f3095b3d8f26ef4bc034712dd0bc456e9e91cb9b8817b51777483",
-      "sizeBytes": 119070299,
-      "notes": "5K 메인동작 하단 상태 표시와 업데이트 화면 Wi-Fi 기본 안내 제거. 고장진단 하단 일반 연결 안내, 좌측 상단 로고 클릭 및 고장진단 길게 누르기 동작 제거."
+      "versionCode": 379,
+      "versionName": "0.14.324",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.324/SmartRoaster.apk",
+      "sha256": "a52dbbf77dd38b8dd81c4f0f177462248258deedb9d7498f63767fc383ef24ea",
+      "sizeBytes": 118496221,
+      "notes": "Smart700·Smart700_Scan·Pro1 자동/수동 새로만들기 화면을 Smart1500·5K와 같은 카드 디자인으로 통일. 생두·무게·타입·컬러 선택 팝업과 선택 아이콘 및 옵션 카드 디자인 적용. 모델별 무게·레시피 동작 유지."
     }
   }
 }
