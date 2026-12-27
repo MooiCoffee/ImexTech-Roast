@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packages": {
     "com.imextech.smart1500.migration": {
-      "versionCode": 372,
-      "versionName": "0.14.317",
-      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.317/SmartRoaster-0.14.317-debug.apk",
-      "sha256": "f7cdfafe4ec978a95e2e9be69e3813acba6aa687054c878ce25e95fab3037bd2",
+      "versionCode": 373,
+      "versionName": "0.14.318",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.318/SmartRoaster.apk",
+      "sha256": "3585192604a70b65ddb5b4b302e1b862237040288267889bed207ed3a7b032c1",
       "sizeBytes": 118479837,
-      "notes": "5K 모드 앱 업데이트가 Android 설치 확인 안내에서 멈추는 문제 수정. 1500·5K 설치 결과 수신 경로 통합, 실제 설치 확인 창 호출 및 응답 시간 초과 안내 추가. 기존 버전에서 설치 화면이 안 열리면 이번 APK는 한 번 직접 설치하세요. 펌웨어 변경 없음."
+      "notes": "배포 APK 이름을 SmartRoaster.apk로 고정. 처음 설치하는 사용자를 위한 Latest 고정 다운로드 링크 지원. 기존 앱 업데이트 및 모델별 저장 유지. 펌웨어 변경 없음."
     }
   }
 }
