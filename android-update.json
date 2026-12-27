@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packages": {
     "com.imextech.smart1500.migration": {
-      "versionCode": 373,
-      "versionName": "0.14.318",
-      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.318/SmartRoaster.apk",
-      "sha256": "3585192604a70b65ddb5b4b302e1b862237040288267889bed207ed3a7b032c1",
+      "versionCode": 374,
+      "versionName": "0.14.319",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.319/SmartRoaster.apk",
+      "sha256": "98242ed288768ad754a990d5163e7204730393aa0f6444255e09424f877dcdea",
       "sizeBytes": 118479837,
-      "notes": "배포 APK 이름을 SmartRoaster.apk로 고정. 처음 설치하는 사용자를 위한 Latest 고정 다운로드 링크 지원. 기존 앱 업데이트 및 모델별 저장 유지. 펌웨어 변경 없음."
+      "notes": "Bluetooth 연결 시 장비 응답으로 모델 자동 인식. 처음 설치한 태블릿에서도 1500/5K 및 기존 모델 화면을 자동 적용하고 재연결합니다. 모델 확인 전 제어 차단, 모델별 레시피·설정 보존. 펌웨어 변경 없음."
     }
   }
 }
