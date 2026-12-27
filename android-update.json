@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packages": {
     "com.imextech.smart1500.migration": {
-      "versionCode": 375,
-      "versionName": "0.14.320",
-      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.320/SmartRoaster.apk",
-      "sha256": "e70efa7d9982b76d1a2a5f50905a9fc35afdbf345f7104e89b2fdcb3351eb783",
-      "sizeBytes": 118479841,
-      "notes": "5K 고장진단 동작 버튼을 1500과 동일한 배경·테두리로 변경. 확인된 동작 출력은 빨간 글자로 표시합니다. Bluetooth 자동 모델 인식 유지."
+      "versionCode": 376,
+      "versionName": "0.14.321",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.321/SmartRoaster.apk",
+      "sha256": "5f09a3820e1cc939c98e3610789c7f67bfc1f6880f5e9804fa07c261a87d0a96",
+      "sizeBytes": 118512697,
+      "notes": "통합 펌웨어 28의 Bluetooth 장비 모델 저장 지원. 모델 미설정 보드 최초 설정, 시스템 설정에서 1500·5K 변경, ESP32 저장 확인 후 재시작·재연결. 모델별 레시피·설정 유지."
     }
   }
 }
