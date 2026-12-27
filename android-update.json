@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packages": {
     "com.imextech.smart1500.migration": {
-      "versionCode": 382,
-      "versionName": "0.14.327",
-      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.327/SmartRoaster.apk",
-      "sha256": "e55e331927df2ae6af987b40b9a34e8d5e64038abbc7b67a1100970f5cd6f055",
-      "sizeBytes": 118496225,
-      "notes": "모든 모델의 상단 로고 오른쪽에 작은 모델명 표시 추가. Smart700·Smart700_Scan·Smart1500·Pro1 표시, 5K는 PRO5로 표시. 기존 UI 개선 포함."
+      "versionCode": 383,
+      "versionName": "0.14.328",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.328/SmartRoaster.apk",
+      "sha256": "a8efa6c3d099de4b10d78ffd35381060c837ca70b34b01afc0066b2a4e6c555c",
+      "sizeBytes": 118496289,
+      "notes": "누적 개선: 모델명을 설정 좌측 메뉴 하단의 배지로 표시(Smart700_S·PRO5 표기), 로고 크기 복원. 관리자 비밀번호 팝업의 화면 비례 크기·숫자 키보드 및 음성 차단. 음성 화면 크기·글자 조정과 5K 홈 이동·중복 버튼 명령 수정. 시작 전 점검 화면 표시 정리·표 행 높이 확대. 5K 메인 물 부족 표시 복구. 기존 모델별 레시피·설정과 통합 펌웨어 29 지원 유지."
     }
   }
 }
