@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packages": {
     "com.imextech.smart1500.migration": {
-      "versionCode": 377,
-      "versionName": "0.14.322",
-      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.322/SmartRoaster.apk",
-      "sha256": "c2c718184f8ddf0bb60f1a1bb05bef5290e67c532431226048bc1e01c9952458",
-      "sizeBytes": 118496225,
-      "notes": "5K 모델 펌웨어 업데이트 확인 주소를 공통 main/version.txt로 수정. 1500과 5K 모두 같은 서버 버전을 표시하며 통합 펌웨어 29를 지원합니다."
+      "versionCode": 378,
+      "versionName": "0.14.323",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.323/SmartRoaster.apk",
+      "sha256": "c6c55e21f79f3095b3d8f26ef4bc034712dd0bc456e9e91cb9b8817b51777483",
+      "sizeBytes": 119070299,
+      "notes": "5K 메인동작 하단 상태 표시와 업데이트 화면 Wi-Fi 기본 안내 제거. 고장진단 하단 일반 연결 안내, 좌측 상단 로고 클릭 및 고장진단 길게 누르기 동작 제거."
     }
   }
 }
