@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packages": {
     "com.imextech.smart1500.migration": {
-      "versionCode": 381,
-      "versionName": "0.14.326",
-      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.326/SmartRoaster.apk",
-      "sha256": "b93e6d29dac3a0020ec84c18eb40a1aeb4d107737ae0d5c19bbdbc0886332173",
-      "sizeBytes": 118496221,
-      "notes": "모든 모델의 관리자 비밀번호 팝업을 화면 크기·방향에 맞게 조정. 입력창·글자 크기 조정 및 숫자 비밀번호 키보드 자동 표시, 완료 키로 확인 지원. 기존 새로만들기·시스템 설정 디자인 통일 포함."
+      "versionCode": 382,
+      "versionName": "0.14.327",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.327/SmartRoaster.apk",
+      "sha256": "e55e331927df2ae6af987b40b9a34e8d5e64038abbc7b67a1100970f5cd6f055",
+      "sizeBytes": 118496225,
+      "notes": "모든 모델의 상단 로고 오른쪽에 작은 모델명 표시 추가. Smart700·Smart700_Scan·Smart1500·Pro1 표시, 5K는 PRO5로 표시. 기존 UI 개선 포함."
     }
   }
 }
