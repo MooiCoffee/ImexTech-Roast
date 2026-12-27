@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packages": {
     "com.imextech.smart1500.migration": {
-      "versionCode": 379,
-      "versionName": "0.14.324",
-      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.324/SmartRoaster.apk",
-      "sha256": "a52dbbf77dd38b8dd81c4f0f177462248258deedb9d7498f63767fc383ef24ea",
+      "versionCode": 381,
+      "versionName": "0.14.326",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.326/SmartRoaster.apk",
+      "sha256": "b93e6d29dac3a0020ec84c18eb40a1aeb4d107737ae0d5c19bbdbc0886332173",
       "sizeBytes": 118496221,
-      "notes": "Smart700·Smart700_Scan·Pro1 자동/수동 새로만들기 화면을 Smart1500·5K와 같은 카드 디자인으로 통일. 생두·무게·타입·컬러 선택 팝업과 선택 아이콘 및 옵션 카드 디자인 적용. 모델별 무게·레시피 동작 유지."
+      "notes": "모든 모델의 관리자 비밀번호 팝업을 화면 크기·방향에 맞게 조정. 입력창·글자 크기 조정 및 숫자 비밀번호 키보드 자동 표시, 완료 키로 확인 지원. 기존 새로만들기·시스템 설정 디자인 통일 포함."
     }
   }
 }
