@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packages": {
     "com.imextech.smart1500.migration": {
-      "versionCode": 386,
-      "versionName": "0.14.331",
-      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.331/SmartRoaster.apk",
-      "sha256": "fbad2517b1a9651182bf3df6774071f79e18a764519529d26014c379594c5735",
-      "sizeBytes": 118771399,
-      "notes": "설정 탭 길게 누르기에서 관리자 비밀번호 확인 후 ESP32 시리얼 기록 초기화. 장비의 정지 확인과 완료 응답을 요구하며 설정·레시피는 보존합니다. 통합 펌웨어 33 이상 필요."
+      "versionCode": 388,
+      "versionName": "0.14.333",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.333/SmartRoaster.apk",
+      "sha256": "f631b36a852bb8209c62f6c949bb155c235af3d15192c86a82c3a9135d58a5ff",
+      "sizeBytes": 118512669,
+      "notes": "5K 기본·확대 그래프의 X/Y축 숫자와 외곽선을 검은색으로 변경. 드럼·빈 온도선 굵기 유지 및 표시 평활화 개선. 이전 모델 수신 차단 수정 포함. HMI 단계 전환·크랙 물분사 동작은 통합 펌웨어34와 함께 적용하세요. 기존 레시피·설정·시리얼 이력 보존."
     }
   }
 }
