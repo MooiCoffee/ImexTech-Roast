@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packages": {
     "com.imextech.smart1500.migration": {
-      "versionCode": 388,
-      "versionName": "0.14.333",
-      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.333/SmartRoaster.apk",
-      "sha256": "f631b36a852bb8209c62f6c949bb155c235af3d15192c86a82c3a9135d58a5ff",
-      "sizeBytes": 118512669,
-      "notes": "5K 기본·확대 그래프의 X/Y축 숫자와 외곽선을 검은색으로 변경. 드럼·빈 온도선 굵기 유지 및 표시 평활화 개선. 이전 모델 수신 차단 수정 포함. HMI 단계 전환·크랙 물분사 동작은 통합 펌웨어34와 함께 적용하세요. 기존 레시피·설정·시리얼 이력 보존."
+      "versionCode": 389,
+      "versionName": "0.14.334",
+      "apkUrl": "https://github.com/MooiCoffee/ImexTech-Roast/releases/download/android-0.14.334/SmartRoaster.apk",
+      "sha256": "5a8dc6c684156d30e4c88995e198018bf47374420ab499312ed74dfe57c7dd1b",
+      "sizeBytes": 119092465,
+      "notes": "전 모델 점검 화면의 다음 버튼을 기본 숨김, 확인된 점검 오류 시에만 표시. 정상 점검 후 로스팅 완료까지 전압으로 중단하지 않는 정책은 펌웨어35와 함께 적용. 기존 HMI 분사 타이밍·그래프 개선과 설정·시리얼 이력 보존."
     }
   }
 }
